@@ -1,0 +1,19 @@
+# Fișiere mari - NU în Git
+*.xlsx
+*.xls
+*.sql
+*.zip
+*.rar
+
+# Laravel
+/vendor
+/node_modules
+.env
+.env.*
+!.env.example
+/storage/*.key
+/public/storage
+/bootstrap/cache/*
+token.txt
+server_report.txt
+webmin-current.deb
